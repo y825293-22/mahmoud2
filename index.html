@@ -114,5 +114,22 @@ function showLove(){
   }
 }
 </script>
+ <style>
+.heart-fall{position:fixed; top:-30px; z-index:9999; pointer-events:none; animation:fall 3.5s linear forwards;}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg); opacity:0;}}
+</style>
+
+<script>
+function makeHeart(){
+  let h = document.createElement('div');
+  h.className = 'heart-fall';
+  h.innerHTML = ['❤️','💘','💖','❣️','💕'][Math.floor(Math.random()*5)];
+  h.style.left = Math.random()*95 + 'vw';
+  h.style.fontSize = (18 + Math.random()*20) + 'px';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(), 3600);
+}
+setInterval(makeHeart, 350);
+</script>
 </body>
 </html>
