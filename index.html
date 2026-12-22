@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>استنى استنى يا محمود!</title>
+<style>
+  body { background: linear-gradient(135deg, #ffe3f0, #e6e0ff); display: flex; justify-content: center; align-items: center; min-height: 100vh; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+  .card { background: white; width: 100%; max-width: 360px; padding: 25px; border-radius: 25px; text-align: center; box-shadow: 0 15px 35px rgba(0,0,0,0.12); }
+  input { width: 90%; padding: 13px; border-radius: 12px; border: 1px solid #ddd; text-align: center; font-size: 17px; outline: none; }
+  .btn { width: 95%; padding: 13px; margin-top: 12px; border: none; border-radius: 12px; color: white; font-size: 16px; font-weight: bold; background: linear-gradient(to left, #ff6b9d, #a78bfa); cursor: pointer; }
+  .hint { color: #888; font-size: 13px; margin-top: 12px; }
+  #gift { display: none; }
+  #gift img { width: 100%; border-radius: 18px; margin-bottom: 10px; }
+  #gift h2 { color: #ff5c8a; margin: 5px 0; }
+  #gift p.msg { color: #444; line-height: 1.9; font-size: 15px; text-align: center; }
+  #love { display: none; font-size: 22px; color: #ff2e7e; font-weight: bold; margin-top: 15px; }
+  .heart { position: fixed; bottom: -20px; font-size: 22px; animation: float 3s linear forwards; pointer-events: none; }
+  @keyframes float { to { transform: translateY(-110vh) rotate(30deg); opacity: 0; } }
+</style>
+</head>
+<body>
+<div class="card" id="lock">
+  <div style="font-size:55px">🧸</div>
+  <h2>🔒 استنى استنى يا محمود!</h2>
+  <p>الجواب ده سر.. اكتب الباسورد</p>
+  <input type="text" id="pass" placeholder="اكتب الباسورد">
+  <button class="btn" onclick="check()">🥺 افتح الجواب</button>
+  <div class="hint">Hint: 🥺 تاريخ عيد ميلادك؟</div>
+  <p id="wrong" style="color:red; display:none;">غلط! حاول تاني 🥺</p>
+</div>
+<div class="card" id="gift">
+  <img src="https://raw.githubusercontent.com/y825293-22/layan-cafe/main/IMG_20261222_17302054.jpeg">
+  <h2>Happy Birthday Mahmoud 🥳🥳</h2>
+  <p class="msg">كل سنه وانت طيب ينور عيني وعقبال مليون سنه وانتي جمبي ومعايا يارب يعيوني عمري كله وانت معايا ومنور حياتي يارب اشوفك دايما مبسوط وناجح وتحقق كل حاجه بتتمناها وانا معاك وجمبك</p>
+  <p class="msg">مش عارفه اقول غير اني بحبك وبحب وجودك واكتر وقت ببق مبسوطه فيه هو الل بنبقي سوا يارب يكوكو اشوفك محقق كل حاجه نفسك فيها حتي لو دلوقتي الدنيا صعبه ومش زي محنا عايزين انا متاكده وواثقه فيك ان كل ده هيعدي ونعمل كل حاجه نفسنا فيها واحنا سوا نحقق كل احلامنا يارب يبيبي السنه دي تكون جميله عليك</p>
+  <p class="msg">انا بحبك اوي يمحمود والله بجد بحبك وبحب كل حاجه فيك وشايفاك اجمل واحسن حاجه حصلتي فحياتي يارب ربنا يديم وجودك فحياتي يعيوني ويجمعنا ببعض علي خير يارب</p>
+  <button class="btn" onclick="showLove()">دوس هنا يا كوكو 🥺</button>
+  <div id="love">بحبك 😚❤️❤️❤️</div>
+</div>
+<script>
+function check() {
+  let password = document.getElementById("pass").value.trim();
+  if (password == "5/11" || password == "05/11" || password == "511" || password == "0511" || password == "5-11") {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("gift").style.display = "block";
+  } else {
+    document.getElementById("wrong").style.display = "block";
+  }
+}
+function showLove() {
+  document.getElementById("love").style.display = "block";
+  for (let i = 0; i < 20; i++) {
+    let h = document.createElement("div");
+    h.className = "heart"; h.innerHTML = "❤️";
+    h.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 3000);
+  }
+}
+</script>
+</body>
+</html>
