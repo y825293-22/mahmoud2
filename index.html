@@ -4,160 +4,80 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>جواب مخصوص ليك 💌</title>
- <meta property="og:title" content="Happy Birthday ya koko 😚❤️">
+<meta property="og:title" content="Happy Birthday ya koko 😚❤️">
 <meta property="og:image" content="https://y825293-22.github.io/mahmoud2/IMG_20261222_17320024.jpeg">
 <style>
-  *{box-sizing:border-box}
-  body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:#eef0f7;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:18px}
-  .wrap{width:100%;max-width:380px;text-align:center}
-  .top{font-weight:800;font-size:28px;margin-bottom:22px}
-  .env{position:relative;width:300px;height:210px;margin:0 auto;cursor:pointer}
-  .env .back{position:absolute;inset:0;background:#fff;border-radius:10px;box-shadow:0 10px 25px rgba(0,0,0,.08);overflow:hidden}
-  .env .back:before{content:"";position:absolute;top:18px;left:20px;right:20px;height:7px;background:#ffd6e2;border-radius:20px}
-  .env .back:after{content:"";position:absolute;top:38px;left:45px;right:45px;height:7px;background:#c9c6ff;border-radius:20px}
-  .env .letter{position:absolute;left:18px;right:18px;top:12px;height:150px;background:white;border-radius:6px;display:flex;align-items:flex-start;justify-content:flex-start;padding:10px;font-size:20px;transition:.6s}
-  .env.open .letter{transform:translateY(-65px)}
-  .pocket{position:absolute;inset:0;background:#e7a8c3;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:0 0 10px 10px}
-  .flap{position:absolute;top:0;left:0;width:100%;height:110px;background:#e9c2d1;clip-path:polygon(0 0,100% 0,50% 100%);transition:.6s;transform-origin:top}
-  .env.open .flap{transform:rotateX(180deg);opacity:.3}
-  .tap{margin-top:28px;color:#555;font-size:16px}
-  .card{background:white;padding:26px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,.1)}
-  input{width:92%;padding:13px;border-radius:12px;border:1px solid #ddd;text-align:center;font-size:17px;outline:none;background:#f1f1f1}
-  .btn{width:96%;padding:13px;margin-top:12px;border:none;border-radius:12px;color:white;font-size:16px;font-weight:bold;background:linear-gradient(to left,#ff6b9d,#a78bfa);cursor:pointer}
-  .hint{color:#888;font-size:13px;margin-top:10px}
-  #letterPage{display:none;text-align:center}
-  .title2{font-size:15px;color:#666}
-  .name{font-size:30px;font-weight:900;margin:2px 0 12px}
-  .name span{color:#ff5c8a}
-  .paper{background:white;border-radius:18px;padding:22px 18px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
-  .paper:before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#f7b8d0;border-radius:3px}
-  .paper p{color:#333;line-height:2;font-size:15.5px;margin:10px 0}
-  .paper img.main{width:100%;border-radius:4px;margin-top:10px;border:6px solid white;box-shadow:0 8px 20px rgba(0,0,0,.15);transform:rotate(-2deg)}
-  .photos{display:flex;gap:12px;justify-content:center;margin-top:18px}
-  .photos img{width:48%;border:6px solid white;box-shadow:0 8px 20px rgba(0,0,0,.15);border-radius:4px;object-fit:cover;aspect-ratio:3/4}
-  .photos img:first-child{transform:rotate(-3deg)}
-  .photos img:last-child{transform:rotate(3deg)}
-  .sign{color:#ff5c8a;font-weight:800;margin-top:10px}
-  #love{display:none;font-size:22px;color:#ff2e7e;font-weight:bold;margin-top:14px}
-  .heart{position:fixed;bottom:-20px;font-size:22px;animation:float 3s linear forwards;pointer-events:none}
-  @keyframes float{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:#eef0f7;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:18px}
+.wrap{width:100%;max-width:380px;text-align:center}
+.top{font-weight:800;font-size:28px;margin-bottom:22px}
+.env{position:relative;width:300px;height:210px;margin:0 auto;cursor:pointer}
+.env .back{position:absolute;inset:0;background:#fff;border-radius:10px;box-shadow:0 10px 25px rgba(0,0,0,.08);overflow:hidden}
+.env .letter{position:absolute;left:18px;right:18px;top:12px;height:150px;background:white;border-radius:6px;display:flex;align-items:flex-start;justify-content:flex-start;padding:10px;font-size:20px;transition:.6s}
+.env.open .letter{transform:translateY(-65px)}
+.pocket{position:absolute;inset:0;background:#e7a8c3;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:0 0 10px 10px}
+.flap{position:absolute;top:0;left:0;width:100%;height:110px;background:#e9c2d1;clip-path:polygon(0 0,100% 0,50% 100%);transition:.6s;transform-origin:top}
+.env.open .flap{transform:rotateX(180deg);opacity:.3}
+.tap{margin-top:28px;color:#555;font-size:16px}
+.card{background:white;padding:26px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,.1)}
+input{width:92%;padding:13px;border-radius:12px;border:1px solid #ddd;text-align:center;font-size:17px;outline:none;background:#f1f1f1}
+.btn{width:96%;padding:13px;margin-top:12px;border:none;border-radius:12px;color:white;font-size:16px;font-weight:bold;background:linear-gradient(to left,#ff6b9d,#a78bfa);cursor:pointer}
+.hint{color:#888;font-size:13px;margin-top:10px}
+#letterPage{display:none;text-align:center}
+.title2{font-size:15px;color:#666}
+.name{font-size:30px;font-weight:900;margin:2px 0 12px}
+.name span{color:#ff5c8a}
+.paper{background:white;border-radius:18px;padding:22px 18px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.paper:before{content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#f7b8d0;border-radius:3px}
+.paper p{color:#333;line-height:2;font-size:15.5px;margin:10px 0}
+.paper img.main{width:100%;border-radius:4px;margin-top:10px;border:6px solid white;box-shadow:0 8px 20px rgba(0,0,0,.15);transform:rotate(-2deg)}
+.photos{display:flex;gap:12px;justify-content:center;margin-top:18px}
+.photos img{width:48%;border:6px solid white;box-shadow:0 8px 20px rgba(0,0,0,.15);border-radius:4px;object-fit:cover;aspect-ratio:3/4}
+.photos img:first-child{transform:rotate(-3deg)}
+.photos img:last-child{transform:rotate(3deg)}
+.sign{color:#ff5c8a;font-weight:800;margin-top:10px}
+#love{display:none;font-size:22px;color:#ff2e7e;font-weight:bold;margin-top:14px}
+.heart-fall{position:fixed;top:-30px;z-index:9999;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div id="lockPage">
-    <div class="card">
-      <div style="font-size:60px">🧸</div>
-      <h2>🔒 استنى استنى!</h2>
-      <p>الجواب ده سر.. اكتب الباسورد</p>
-      <input type="text" id="pass" placeholder="اكتب الباسورد">
-      <button class="btn" onclick="check()">🥺 افتح الجواب</button>
-      <div class="hint">Hint: 🥺 يوم كنا مبسوطين فيه اوي</div>
-      <p id="wrong" style="color:red;display:none">غلط! حاول تاني 🥺</p>
-    </div>
-  </div>
-  <div id="envPage" style="display:none">
-    <div class="top">شطور يروحي 😉</div>
-    <div class="env" id="env" onclick="openEnv()">
-      <div class="back"></div>
-      <div class="letter">♡</div>
-      <div class="pocket"></div>
-      <div class="flap"></div>
-    </div>
-    <div class="tap">دوس ع الجواب</div>
-  </div>
-  <div id="letterPage">
-    <div class="title2">✦ جواب مخصوص ليك ✦</div>
-    <div class="name">♡ <span>my man🫂💘</span></div>
-    <div class="paper">
-      <p id="typeText" style="text-align:center; font-size:19px; line-height:1.9; color:#333; min-height:200px;"></p>
-      <div class="sign">ياسوو❣️</div>
-      <img class="main" src="IMG_20261222_19481017.jpeg">
-      <div class="photos">
-        <img src="IMG_20261217_20385157.jpeg">
-        <img src="IMG_20261222_19482799.jpeg">
-      </div>
-      <button class="btn" onclick="showLove()">دوس هنا يا كوكو 🥺</button>
-     
-      <div id="love">😂بتنفسك❤️❤️❤️</div>
-
-
-     
-     <button onclick="document.getElementById('songBox').style.display='block'; this.style.display='none'" style="background:linear-gradient(to left,#ff2e63,#ff8fab); color:white; border:none; padding:14px 22px; border-radius:30px; font-size:18px; font-weight:bold; width:100%; cursor:pointer;">  دوس هنا واسمع الاغنيه دي يروحي🎶❤️</button>
-
-     
-<div id="songBox" style="display:none; margin-top:15px;">
-<p style="text-align:center; font-size:19px; line-height:1.8; color:#ff2e63; font-weight:bold; margin:10px 0;">عشره عمري ونصيبي ❣️<br>عيشنا سوا اجمل حكايات ولسه قدامنا العمر كله سوا<br>Happy birthday my fav person 💘🫂</p>
+<div id="lockPage"><div class="card"><div style="font-size:60px">🧸</div><h2>🔒 استنى استنى!</h2><p>الجواب ده سر.. اكتب الباسورد</p><input type="text" id="pass" placeholder="اكتب الباسورد"><button class="btn" onclick="check()">🥺 افتح الجواب</button><div class="hint">Hint: 🥺 يوم كنا مبسوطين فيه اوي</div><p id="wrong" style="color:red;display:none">غلط! حاول تاني 🥺</p></div></div>
+<div id="envPage" style="display:none"><div class="top">شطور يروحي 😉</div><div class="env" id="env" onclick="openEnv()"><div class="back"></div><div class="letter">♡</div><div class="pocket"></div><div class="flap"></div></div><div class="tap">دوس ع الجواب</div></div>
+<div id="letterPage">
+<div class="title2">✦ جواب مخصوص ليك ✦</div>
+<div class="name">♡ <span>my man🫂💘</span></div>
+<div class="paper">
+<p id="typeText" style="text-align:center;font-size:19px;line-height:1.9;color:#333;min-height:200px"></p>
+<div class="sign">ياسوو❣️</div>
+<img class="main" src="IMG_20261222_19481017.jpeg">
+<div class="photos"><img src="IMG_20261217_20385157.jpeg"><img src="IMG_20261222_19482799.jpeg"></div>
+<button class="btn" onclick="showLove()">دوس هنا يا كوكو 🥺</button>
+<div id="love">😂بتنفسك❤️❤️❤️</div>
+<button onclick="document.getElementById('songBox').style.display='block';this.style.display='none'" style="background:linear-gradient(to left,#ff2e63,#ff8fab);color:white;border:none;padding:14px 22px;border-radius:30px;font-size:18px;font-weight:bold;width:100%;cursor:pointer;margin-top:14px">دوس هنا واسمع الاغنيه دي يروحي🎶❤️</button>
+<div id="songBox" style="display:none;margin-top:15px">
+<p style="text-align:center;font-size:19px;line-height:1.8;color:#ff2e63;font-weight:bold;margin:10px 0">عشره عمري ونصيبي ❣️<br>عيشنا سوا اجمل حكايات ولسه قدامنا العمر كله سوا<br>Happy birthday my fav person 💘🫂</p>
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3Yea5LZo4FIuaW9Uxbx4Bv?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </div>
-    <div style="text-align:center; margin:30px 0;">
-<p style="font-size:21px; font-weight:bold; color:#ff2e63;">توعدني نفضل سوا؟ 🥹❤️</p>
-<button onclick="showLove()" style="background:#ff2e63; color:white; border:none; padding:12px 25px; border-radius:30px; font-size:18px; font-weight:bold; margin:5px; cursor:pointer;">أوعدك 💘</button>
-<button onclick="showLove()" style="background:#ff8fab; color:white; border:none; padding:12px 25px; border-radius:30px; font-size:18px; font-weight:bold; margin:5px; cursor:pointer;">أوعدك بردو 🫂</button>
-<p id="loveAnswer" style="display:none; font-size:20px; font-weight:bold; color:#ff2e63; margin-top:15px; line-height:1.8;">وأنا أوعدك هفضل جمبك ومعاك طول العمر ❤️<br>بحبك يضكتره 😂💘</p>
-    </div> 
-    </div>
-  </div>
+<div style="text-align:center;margin:30px 0">
+<p style="font-size:21px;font-weight:bold;color:#ff2e63">توعدني نفضل سوا؟ 🥹❤️</p>
+<button onclick="showPromise()" style="background:#ff2e63;color:white;border:none;padding:12px 25px;border-radius:30px;font-size:18px;font-weight:bold;margin:5px;cursor:pointer">أوعدك 💘</button>
+<button onclick="showPromise()" style="background:#ff8fab;color:white;border:none;padding:12px 25px;border-radius:30px;font-size:18px;font-weight:bold;margin:5px;cursor:pointer">أوعدك بردو 🫂</button>
+<p id="loveAnswer" style="display:none;font-size:20px;font-weight:bold;color:#ff2e63;margin-top:15px;line-height:1.8">وأنا أوعدك هفضل جمبك ومعاك طول العمر ❤️<br>بحبك يا عشره عمري ونصيبي 💘</p>
+</div>
+</div>
+</div>
 </div>
 <script>
-function check(){
-  let p=document.getElementById("pass").value.trim();
-  if(p=="5/11"||p=="05/11"||p=="511"||p=="0511"||p=="5-11"){
-    document.getElementById("lockPage").style.display="none";
-    document.getElementById("envPage").style.display="block";
-  }else{document.getElementById("wrong").style.display="block";}
-}
-function openEnv(){
-  document.getElementById("env").classList.add("open");
-  setTimeout(()=>{
-    document.getElementById("envPage").style.display="none";
-    document.getElementById("letterPage").style.display="block";
-  },700);
-}
-function showLove(){
-  document.getElementById("love").style.display="block";
-  for(let i=0;i<20;i++){
-    let h=document.createElement("div");h.className="heart";h.innerHTML="❤️";
-    h.style.left=Math.random()*100+"vw";document.body.appendChild(h);
-    setTimeout(()=>h.remove(),3000);
-  }
-}
+function check(){let p=document.getElementById("pass").value.trim();if(p=="5/11"||p=="05/11"||p=="511"||p=="0511"||p=="5-11"){document.getElementById("lockPage").style.display="none";document.getElementById("envPage").style.display="block"}else{document.getElementById("wrong").style.display="block"}}
+function makeHeart(){let h=document.createElement('div');h.className='heart-fall';h.innerHTML=['🫶🏻','💘','💖','❣️','♡'][Math.floor(Math.random()*5)];h.style.left=Math.random()*95+'vw';h.style.fontSize=(18+Math.random()*20)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),3600)}
+let mainText="كل سنه وانت طيب ينور عيني وعقبال مليون سنه وانت جمبي ومعايا يارب يعيوني عمري كله وانت معايا ومنور حياتي يارب اشوفك دايما مبسوط وناجح وتحقق كل حاجه بتتمناها وانا معاك وجمبك مش عارفه اقول غير اني بحبك وبحب وجودك واكتر وقت ببق مبسوطه فيه هو الل بنبقي سوا يارب يكوكو اشوفك محقق كل حاجه نفسك فيها حتي لو دلوقتي الدنيا صعبه ومش زي محنا عايزين انا متاكده وواثقه فيك ان كل ده هيعدي ونعمل كل حاجه نفسنا فيها واحنا سوا نحقق كل احلامنا يارب يبيبي السنه دي تكون جميله عليك انا بحبك اوي يمحمود والله بجد بحبك وبحب كل حاجه فيك وشايفاك اجمل واحسن حاجه حصلتي فحياتي يارب ربنا يديم وجودك فحياتي يعيوني ويجمعنا ببعض علي خير يارب بحبك 😚";
+let i=0;
+function typeWriter(){let el=document.getElementById('typeText');if(i<=mainText.length){el.innerHTML=mainText.slice(0,i);i++;setTimeout(typeWriter,45)}}
+function openEnv(){document.getElementById("env").classList.add("open");setTimeout(()=>{document.getElementById("envPage").style.display="none";document.getElementById("letterPage").style.display="block";setInterval(makeHeart,350);for(let k=0;k<15;k++)setTimeout(makeHeart,k*150);typeWriter()},700)}
+function showLove(){document.getElementById("love").style.display="block";for(let k=0;k<20;k++)setTimeout(makeHeart,k*100)}
+function showPromise(){document.getElementById('loveAnswer').style.display='block';for(let k=0;k<25;k++)setTimeout(makeHeart,k*100)}
 </script>
- <style>
-.heart-fall{position:fixed; top:-30px; z-index:9999; pointer-events:none; animation:fall 3.5s linear forwards;}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg); opacity:0;}}
-</style>
-
-<script>
-function makeHeart(){
-  let h = document.createElement('div');
-  h.className = 'heart-fall';
-  h.innerHTML = ['🫶🏻','💘💍','💖🫂','❣️','♡'][Math.floor(Math.random()*5)];
-  h.style.left = Math.random()*95 + 'vw';
-  h.style.fontSize = (18 + Math.random()*20) + 'px';
-  document.body.appendChild(h);
-  setTimeout(()=>h.remove(), 3600);
-}
-setInterval(makeHeart, 350);
-</script>
- <script>
-let mainText = "كل سنه وانت طيب ينور عيني وعقبال مليون سنه وانت جمبي ومعايا يارب يعيوني عمري كله وانت معايا ومنور حياتي يارب اشوفك دايما مبسوط وناجح وتحقق كل حاجه بتتمناها وانا معاك وجمبك مش عارفه اقول غير اني بحبك وبحب وجودك واكتر وقت ببق مبسوطه فيه هو الل بنبقي سوا يارب يكوكو اشوفك محقق كل حاجه نفسك فيها حتي لو دلوقتي الدنيا صعبه ومش زي محنا عايزين انا متاكده وواثقه فيك ان كل ده هيعدي ونعمل كل حاجه نفسنا فيها واحنا سوا نحقق كل احلامنا يارب يبيبي السنه دي تكون جميله عليك انا بحبك اوي يمحمود والله بجد بحبك وبحب كل حاجه فيك وشايفاك اجمل واحسن حاجه حصلتي فحياتي يارب ربنا يديم وجودك فحياتي يعيوني ويجمعنا ببعض علي خير يارب بحبك 😚";
-let el = document.getElementById('typeText');
-let i = 0;
-function typeWriter(){
-  if(el && i <= mainText.length){
-    el.innerHTML = mainText.slice(0, i) + '<span style="color:#ff2e63">|</span>';
-    i++;
-    setTimeout(typeWriter, 45);
-  }
-}
-setTimeout(typeWriter, 800);
- </script>
-<script>
-function showLove(){
-  document.getElementById('loveAnswer').style.display='block';
-  for(let i=0;i<25;i++) setTimeout(makeHeart, i*100);
-}
-</script> 
 </body>
 </html>
