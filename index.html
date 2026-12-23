@@ -122,7 +122,7 @@ function showLove(){
 function makeHeart(){
   let h = document.createElement('div');
   h.className = 'heart-fall';
-  h.innerHTML = ['❤️','💘','💖','❣️','💕'][Math.floor(Math.random()*5)];
+  h.innerHTML = ['❤️','💘💍','💖🫂','❣️❣️❣️','💕'][Math.floor(Math.random()*5)];
   h.style.left = Math.random()*95 + 'vw';
   h.style.fontSize = (18 + Math.random()*20) + 'px';
   document.body.appendChild(h);
@@ -131,7 +131,7 @@ function makeHeart(){
 setInterval(makeHeart, 350);
 </script>
  <script>
-let mainText = "كل سنه وانت طيب ينور عيني وعقبال مليون سنه وانتي جمبي ومعايا يارب يعيوني عمري كله وانت معايا ومنور حياتي يارب اشوفك دايما مبسوط وناجح وتحقق كل حاجه بتتمناها وانا معاك وجمبك مش عارفه اقول غير اني بحبك وبحب وجودك واكتر وقت ببق مبسوطه فيه هو الل بنبقي سوا يارب يكوكو اشوفك محقق كل حاجه نفسك فيها حتي لو دلوقتي الدنيا صعبه ومش زي محنا عايزين انا متاكده وواثقه فيك ان كل ده هيعدي ونعمل كل حاجه نفسنا فيها واحنا سوا نحقق كل احلامنا يارب يبيبي السنه دي تكون جميله عليك انا بحبك اوي يمحمود والله بجد بحبك وبحب كل حاجه فيك وشايفاك اجمل واحسن حاجه حصلتي فحياتي يارب ربنا يديم وجودك فحياتي يعيوني ويجمعنا ببعض علي خير يارب بحبك 😚";
+let mainText = "كل سنه وانت طيب ينور عيني وعقبال مليون سنه وانت جمبي ومعايا يارب يعيوني عمري كله وانت معايا ومنور حياتي يارب اشوفك دايما مبسوط وناجح وتحقق كل حاجه بتتمناها وانا معاك وجمبك مش عارفه اقول غير اني بحبك وبحب وجودك واكتر وقت ببق مبسوطه فيه هو الل بنبقي سوا يارب يكوكو اشوفك محقق كل حاجه نفسك فيها حتي لو دلوقتي الدنيا صعبه ومش زي محنا عايزين انا متاكده وواثقه فيك ان كل ده هيعدي ونعمل كل حاجه نفسنا فيها واحنا سوا نحقق كل احلامنا يارب يبيبي السنه دي تكون جميله عليك انا بحبك اوي يمحمود والله بجد بحبك وبحب كل حاجه فيك وشايفاك اجمل واحسن حاجه حصلتي فحياتي يارب ربنا يديم وجودك فحياتي يعيوني ويجمعنا ببعض علي خير يارب بحبك 😚";
 let el = document.getElementById('typeText');
 let i = 0;
 function typeWriter(){
@@ -143,5 +143,18 @@ function typeWriter(){
 }
 setTimeout(typeWriter, 800);
  </script>
+ <div style="text-align:center; margin:30px 0;">
+<p style="font-size:21px; font-weight:bold; color:#ff2e63;">توعدني نفضل سوا؟ 🥹❤️</p>
+<button onclick="showLove()" style="background:#ff2e63; color:white; border:none; padding:12px 25px; border-radius:30px; font-size:18px; font-weight:bold; margin:5px; cursor:pointer;">أوعدك 💘</button>
+<button onclick="showLove()" style="background:#ff8fab; color:white; border:none; padding:12px 25px; border-radius:30px; font-size:18px; font-weight:bold; margin:5px; cursor:pointer;">أوعدك بردو 🫂</button>
+<p id="loveAnswer" style="display:none; font-size:20px; font-weight:bold; color:#ff2e63; margin-top:15px; line-height:1.8;">وأنا أوعدك هفضل جمبك ومعاك طول العمر ❤️<br> بحبك يضكتره😂💘 </p>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById('loveAnswer').style.display='block';
+  for(let i=0;i<25;i++) setTimeout(makeHeart, i*100);
+}
+</script>
 </body>
 </html>
